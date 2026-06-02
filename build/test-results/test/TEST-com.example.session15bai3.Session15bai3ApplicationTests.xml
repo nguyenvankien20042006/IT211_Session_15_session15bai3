@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.session15bai3.Session15bai3ApplicationTests" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-06-01T08:08:40.132Z" hostname="LAPTOP-64TSQMG3" time="2.907">
+  <properties/>
+  <testcase name="productsRequireAuthentication()" classname="com.example.session15bai3.Session15bai3ApplicationTests" time="0.659"/>
+  <testcase name="homeIsPublic()" classname="com.example.session15bai3.Session15bai3ApplicationTests" time="0.06"/>
+  <testcase name="productsAllowAuthenticatedUser()" classname="com.example.session15bai3.Session15bai3ApplicationTests" time="0.185"/>
+  <testcase name="contextLoads()" classname="com.example.session15bai3.Session15bai3ApplicationTests" time="0.003"/>
+  <system-out><![CDATA[15:08:40.290 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.session15bai3.Session15bai3ApplicationTests]: Session15bai3ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:08:40.394 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.session15bai3.Session15bai3Application for test class com.example.session15bai3.Session15bai3ApplicationTests
+15:08:40.464 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.session15bai3.Session15bai3ApplicationTests]: Session15bai3ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:08:40.468 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.session15bai3.Session15bai3Application for test class com.example.session15bai3.Session15bai3ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-01T15:08:40.805+07:00  INFO 18048 --- [session15bai3] [    Test worker] c.e.s.Session15bai3ApplicationTests      : Starting Session15bai3ApplicationTests using Java 17.0.18 with PID 18048 (started by Quyet in E:\JavaWebService\session15bai3)
+2026-06-01T15:08:40.806+07:00  INFO 18048 --- [session15bai3] [    Test worker] c.e.s.Session15bai3ApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-06-01T15:08:41.578+07:00  INFO 18048 --- [session15bai3] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-01T15:08:41.961+07:00  INFO 18048 --- [session15bai3] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-06-01T15:08:41.963+07:00  INFO 18048 --- [session15bai3] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-06-01T15:08:41.966+07:00  INFO 18048 --- [session15bai3] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-06-01T15:08:42.105+07:00  INFO 18048 --- [session15bai3] [    Test worker] c.e.s.Session15bai3ApplicationTests      : Started Session15bai3ApplicationTests in 1.566 seconds (process running for 2.762)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
